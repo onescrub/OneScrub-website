@@ -18,3 +18,78 @@ footer{padding:24px 7.2%;display:flex;align-items:center;justify-content:space-b
 /* About page */
 .about-hero{padding:85px 7.2% 65px;background:var(--cream)}.about-hero h1{max-width:850px}.about-hero p{max-width:570px;color:#65716b;line-height:1.9}.about-story{padding:30px 7.2% 100px}.about-row{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center;padding:48px 0}.about-row.reverse .about-image{order:0}.about-row.reverse .about-copy{order:1}.about-image{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--sage);display:block}.about-copy .section-kicker{margin-bottom:22px}.about-copy h2{font-size:clamp(34px,4vw,48px);margin-bottom:22px}.about-copy p{color:#65716b;line-height:1.9;max-width:500px}.about-callout{background:var(--forest);color:var(--cream);padding:70px 7.2%;display:flex;justify-content:space-between;align-items:center;gap:30px}.about-callout h2{font-size:clamp(30px,4vw,45px);margin:0}.about-callout h2 em{color:var(--sage)}
 @media(max-width:850px){.about-hero{padding:60px 5% 40px}.about-story{padding:15px 5% 65px}.about-row{grid-template-columns:1fr;gap:25px;padding:30px 0}.about-row.reverse .about-image{order:0}.about-row.reverse .about-copy{order:0}.about-callout{padding:55px 5%;flex-direction:column;align-items:flex-start}}
+
+/* OneScrub site-wide branding, FAQ, Contact, and Privacy Policy additions */
+.brand-name{font-family:var(--sans);font-size:15px;font-weight:700;letter-spacing:.04em;color:var(--forest);white-space:nowrap}
+.hero-product-image{position:relative;z-index:2;width:min(66%,300px);height:88%;object-fit:contain;filter:drop-shadow(12px 18px 12px #234e4325)}
+.values-center{overflow:hidden}
+.values-center img{width:76px;height:76px;object-fit:contain;border-radius:4px}
+.faqs{background:#eeece3}
+.faq-heading{display:grid;grid-template-columns:1fr .65fr;gap:8%;align-items:end;margin:30px 0 45px}
+.faq-heading h2{font-size:clamp(38px,4.5vw,58px);margin:0}
+.faq-heading p{color:#65716b;line-height:1.9;max-width:430px}
+.faq-list{border-top:1px solid #234e4325}
+.faq-item{border-bottom:1px solid #234e4325;padding:21px 0}
+.faq-item summary{cursor:pointer;list-style:none;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:after{content:"+";font-size:23px;font-weight:400;color:var(--forest)}
+.faq-item[open] summary:after{content:"−"}
+.faq-item p{margin:15px 35px 2px 0;color:#65716b;line-height:1.85;font-size:13px;max-width:700px}
+.faq-cta{margin-top:45px;padding:30px;background:var(--sage);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.faq-cta h3{font-family:var(--serif);font-size:27px;font-weight:500;margin:0}
+.faq-cta p{margin:0;color:#42594d;font-size:13px}
+.faq-cta .button{margin:0}
+.site-footer{padding:35px 7.2% 22px;background:#eae8df;color:#758078;letter-spacing:.04em;font-size:12px;display:grid;grid-template-columns:1fr 1.5fr;gap:28px 8%}
+.site-footer .footer-brand{align-self:start;display:flex;gap:12px;color:var(--forest);letter-spacing:0}
+.site-footer .footer-brand .brand-logo{width:48px;height:48px}
+.site-footer .brand-name{font-size:17px}
+.footer-columns{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.footer-column{display:flex;flex-direction:column;gap:9px}
+.footer-column h2{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--charcoal);margin:0 0 4px}
+.footer-column a{font-size:11px;color:#66736b;letter-spacing:0;transition:color .2s}
+.footer-column a:hover{color:var(--forest)}
+.footer-bottom{grid-column:1/-1;border-top:1px solid #234e4320;padding-top:16px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:9px;letter-spacing:.1em}
+.back-top{font-weight:700}
+.contact-hero,.policy-hero{padding:85px 7.2% 55px;background:var(--cream)}
+.contact-hero h1,.policy-hero h1{max-width:850px}
+.contact-hero p:not(.eyebrow),.policy-hero>p:not(.eyebrow){max-width:560px;color:#65716b;line-height:1.9}
+.contact-details{padding-top:45px;padding-bottom:65px;background:#eeece3}
+.contact-links-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+.contact-link-card{background:var(--cream);border:1px solid #234e4318;padding:25px;display:flex;align-items:center;gap:17px;transition:transform .2s,border-color .2s}
+.contact-link-card:hover{transform:translateY(-3px);border-color:#a8c9b5}
+.contact-link-icon{width:44px;height:44px;border-radius:50%;background:var(--forest);color:var(--cream);display:grid;place-items:center;font-size:22px;flex-shrink:0}
+.contact-link-card>span:nth-child(2){display:flex;flex-direction:column;gap:3px;min-width:0}
+.contact-link-card strong{font-size:14px;color:var(--charcoal)}
+.contact-link-card small{font-size:12px;color:#65716b;overflow-wrap:anywhere}
+.contact-arrow{margin-left:auto;color:var(--forest);font-size:19px}
+.feedback-section{background:var(--cream);display:grid;grid-template-columns:.7fr 1.3fr;gap:8%;align-items:start}
+.feedback-intro h2{font-size:clamp(35px,4vw,49px);margin:25px 0}
+.feedback-intro p{color:#65716b;line-height:1.9;max-width:360px}
+.tally-embed{width:100%;min-width:0;background:transparent}
+.tally-embed iframe{display:block;width:100%;min-height:620px;border:0;background:transparent}
+.policy-note{padding:13px 16px;border-left:3px solid var(--amber);background:#eeece3;font-size:12px}
+.policy-content{max-width:900px;padding:25px 7.2% 90px;margin:0 auto}
+.policy-content section{padding:24px 0;border-bottom:1px solid #234e4320}
+.policy-content h2{font-size:24px;margin:0 0 12px;color:var(--forest);letter-spacing:-.02em}
+.policy-content p{color:#65716b;line-height:1.9;margin:0;font-size:14px}
+.policy-date{padding-top:25px;font-size:12px;color:#65716b}
+@media(max-width:850px){
+ .faq-heading{grid-template-columns:1fr;gap:20px}
+ .site-footer{grid-template-columns:1fr;padding:30px 5% 20px;gap:25px}
+ .footer-columns{gap:16px}
+ .contact-hero,.policy-hero{padding:60px 5% 40px}
+ .contact-details,.feedback-section{padding:60px 5%}
+ .contact-links-grid{grid-template-columns:1fr}
+ .feedback-section{grid-template-columns:1fr;gap:28px}
+ .policy-content{padding:20px 5% 65px}
+}
+@media(max-width:500px){
+ .brand-name{font-size:13px}
+ .hero-product-image{width:72%;height:84%}
+ .footer-columns{grid-template-columns:1fr 1fr;row-gap:24px}
+ .footer-column:last-child{grid-column:1/-1}
+ .footer-bottom{flex-direction:column;align-items:flex-start}
+ .faq-cta{align-items:flex-start;flex-direction:column}
+ .contact-link-card{padding:18px}
+ .tally-embed iframe{min-height:700px}
+}
