@@ -21,7 +21,7 @@ footer{padding:24px 7.2%;display:flex;align-items:center;justify-content:space-b
 
 /* OneScrub site-wide branding, FAQ, Contact, and Privacy Policy additions */
 .brand-name{font-family:var(--sans);font-size:15px;font-weight:700;letter-spacing:.04em;color:var(--forest);white-space:nowrap}
-.hero-product-image{position:relative;z-index:2;width:min(66%,300px);height:88%;object-fit:contain;filter:drop-shadow(12px 18px 12px #234e4325)}
+.hero-product-image{position:relative;z-index:2;width:min(44%,200px);height:59%;object-fit:contain;filter:drop-shadow(12px 18px 12px #234e4325)}
 .values-center{overflow:hidden}
 .values-center img{width:76px;height:76px;object-fit:contain;border-radius:4px}
 .faqs{background:#eeece3}
