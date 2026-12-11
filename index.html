@@ -8,55 +8,67 @@
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="shortcut icon" href="favicon.ico">
   <link rel="stylesheet" href="styles.css">
+
+  <style>
+    /* Homepage design section refinements */
+    .design-details{display:grid;grid-template-columns:minmax(220px,.72fr) minmax(0,1.28fr);gap:34px;align-items:stretch;margin:0 0 48px;padding:28px;background:#fffdf8;border:1px solid #e5e2d8;border-radius:20px;}
+    .design-detail-intro{padding:8px 12px;display:flex;flex-direction:column;justify-content:center;}
+    .detail-label{font-size:10px;font-weight:800;letter-spacing:.16em;color:var(--forest);}
+    .design-detail-intro h3{font-size:clamp(27px,3vw,38px);line-height:1.13;margin:16px 0;}
+    .design-detail-intro h3 em{color:var(--forest);font-style:normal;}
+    .design-detail-intro p{font-size:14px;line-height:1.8;color:#65716b;margin:0;}
+    .design-detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+    .design-detail-card{display:flex;gap:13px;background:#f5f3eb;border-radius:13px;padding:18px 16px;align-items:flex-start;}
+    .detail-index{flex:0 0 29px;width:29px;height:29px;border-radius:50%;display:grid;place-items:center;background:#234e43;color:#f5f3eb;font-size:10px;font-weight:800;}
+    .design-detail-card h4{font-size:15px;line-height:1.35;margin:1px 0 8px;color:#26332f;}
+    .design-detail-card p{font-size:12px;line-height:1.7;color:#65716b;margin:0;}
+    .prototype-backdrop{display:flex!important;align-items:center!important;justify-content:center!important;}
+    .prototype-backdrop img{height:68%!important;width:auto!important;max-width:66%!important;object-fit:contain!important;object-position:center center!important;margin:auto!important;}
+    .prototype-photo{display:flex;flex-direction:column;align-items:stretch;}
+    .prototype-photo .prototype-backdrop{width:100%;}
+    @media(max-width:760px){.design-details{grid-template-columns:1fr;padding:19px;gap:20px}.design-detail-grid{grid-template-columns:1fr}.design-detail-intro{padding:5px 2px}.prototype-backdrop img{height:72%!important;max-width:72%!important;}}
+  </style>
+
   <script src="script.js" defer></script>
 </head>
 <body id="top">
   <header class="site-header">
-    <a class="brand" href="index.html#home" aria-label="OneScrub home"><img class="brand-logo" src="logo.webp" alt=""><span class="brand-name">OneScrub</span></a>
+    <a class="brand" href="/#home" aria-label="OneScrub home"><img class="brand-logo" src="logo.webp" alt=""><span class="brand-name">OneScrub</span></a>
     <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav class="nav-links" aria-label="Main navigation">
-      <a href="index.html#home">Home</a><a href="about.html">About Us</a>
-      <a class="nav-cta" href="contact.html">Get in Touch <span>↗</span></a>
+      <a href="/#home">Home</a><a href="/about">About Us</a>
+      <a class="nav-cta" href="/contact">Get in Touch <span>↗</span></a>
     </nav>
   </header>
 
   <main>
-    <section class="hero" id="home">
-      <div class="hero-copy reveal">
-        <p class="eyebrow"><span class="eyebrow-line"></span> RETHINK YOUR ROUTINE</p>
-        <h1>A cleaner kitchen.<br><em>A considered design.</em></h1>
-        <p class="hero-text">Everyday kitchen cleaning, thoughtfully reimagined. Meet a scrubber concept built around simple design, adaptable cleaning, and less waste.</p>
-        <div class="hero-actions"><a class="button button-dark" href="#design">Explore the design <span>↓</span></a><a class="text-link" href="#values">Our approach <span>↗</span></a></div>
-      </div>
-      <div class="hero-visual">
-        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
-        <div class="visual-label label-top">DESIGN THAT WORKS<br><b>WITH YOUR ROUTINE</b></div>
-<img class="hero-product-image" src="product-brush.webp" alt="OneScrub brush product concept">
-        <div class="visual-label label-bottom"><span>01 / CONCEPT</span><span>FORM MEETS FUNCTION</span></div>
-        <div class="visual-stamp">MADE FOR<br><b>DAILY LIFE</b></div>
-      </div>
-    </section>
+    <section class="hero hero-banner" id="home"><div class="hero-banner-overlay"></div><div class="hero-banner-copy reveal">
+<p class="eyebrow"><span class="eyebrow-line"></span> RETHINK YOUR ROUTINE</p><h1>A hassle-free tool to<br><em>simplify kitchen cleaning.</em></h1><p class="hero-text">Built around real needs.</p><div class="hero-actions"><a class="button button-dark" href="/contact">Reserve yours Today <span>↗</span></a></div></div></section>
 
     <section class="ticker" aria-label="Design principles"><div class="ticker-track"><span>THOUGHTFUL DESIGN</span><i>★</i><span>ADAPTABLE CLEANING</span><i>★</i><span>LESS WASTE</span><i>★</i><span>DUAL-CHAMBER CAPACITY</span><i>★</i><span>ERGANOMIC SHAPE</span><i>★</i><span>HASSLE-FREE SCRUBBING</span></div></section>
 
-    <section class="intro section-pad" id="design">
-      <div class="section-kicker">01 — THE DESIGN</div>
-      <div class="intro-content reveal"><h2>One tool.<br><em>More thoughtful cleaning.</em></h2><p>We’re exploring a new approach to the kitchen scrubber: a considered form with a dual-chamber concept and replaceable heads. The goal is to make everyday cleaning feel simpler, more adaptable, and intentional.</p></div>
-      <div class="intro-bottom"><span>DESIGNED AROUND REAL KITCHENS</span><span class="big-arrow">↘</span></div>
-    </section>
+    <section class="family-section section-pad" id="family"><div class="family-image-wrap"><img src="GroupPic.png" alt="The OneScrub team of high school business students"></div><div class="family-copy reveal"><div class="section-kicker">01 — THE ONESCRUB FAMILY</div><h2>Welcome to the<br><em>OneScrub Family.</em></h2><p>We’re a team of high school business students working together to develop a kitchen-cleaning concept shaped by real needs. Through research, conversations, and testing ideas, we’re learning how thoughtful design can improve everyday routines.</p><p>We’d love to hear your questions, ideas, and feedback as our project evolves.</p><a class="button button-dark" href="/contact">Contact Us <span>↗</span></a></div></section>
+
+    <section class="design-section section-pad" id="design"><div class="section-kicker">02 — THE DESIGN PROCESS</div><div class="design-heading"><h2>From an idea<br><em>to a working prototype.</em></h2><p>We’re developing OneScrub through hands-on experimentation. From 3D printing early models to refining the prototype, each step helps us explore how the concept could work in a real kitchen.</p></div>
+      <div class="product-explainer design-details">
+        <div class="design-detail-intro"><span class="detail-label">HOW THE CONCEPT WORKS</span><h3>Three components.<br><em>One adaptable tool.</em></h3><p>OneScrub brings together a body, a replaceable brush head, and a cap. The design is intended to keep different cleaning materials separate while making the brush easy to adapt.</p></div>
+        <div class="design-detail-grid">
+          <article class="design-detail-card"><span class="detail-index">01</span><div><h4>Two chambers in the body</h4><p>One chamber is intended for a liquid cleaning agent; the other can hold an abrasive, such as salt. Separate compartments let the concept accommodate both materials.</p></div></article>
+          <article class="design-detail-card"><span class="detail-index">02</span><div><h4>A side outlet, with a replaceable head</h4><p>The abrasive is planned to dispense through a small controlled opening on the side. This keeps the base free for a screw-on brush head that can be changed with ease.</p></div></article>
+          <article class="design-detail-card"><span class="detail-index">03</span><div><h4>Button-powered liquid dispensing</h4><p>We’re exploring a compressible cap with a top button that creates pressure to push out a controlled amount of liquid—similar in principle to a soap-dispensing brush.</p></div></article>
+          <article class="design-detail-card"><span class="detail-index">04</span><div><h4>Brush heads for different tasks</h4><p>A replaceable head could allow different variants, such as a more abrasive steel-wool-style head for tougher cookware. These details are still being developed and tested.</p></div></article>
+        </div>
+      </div>
+      <div class="design-gallery"><figure class="design-photo print-photo"><img src="3d-printing.webp" alt="3D printer creating an early OneScrub model"><figcaption>01 / PROTOTYPING — TESTING THE FORM</figcaption></figure><figure class="design-photo prototype-photo"><div class="prototype-backdrop"><img src="product-brush.webp" alt="OneScrub brush prototype render"></div><figcaption>02 / THE PROTOTYPE — A CONCEPT IN DEVELOPMENT</figcaption></figure></div></section>
 
     <section class="features section-pad" id="features">
-      <div class="features-heading reveal"><div class="section-kicker">02 — WHAT SETS IT APART</div><h2>Small details.<br><em>Meaningful thinking.</em></h2></div>
+      <div class="features-heading reveal"><div class="section-kicker">03 — WHAT SETS IT APART</div><h2>Small details.<br><em>Meaningful thinking.</em></h2></div>
       <div class="feature-grid">
-        <article class="feature-card feature-card-dark reveal"><div class="feature-number">01</div><div class="feature-icon icon-chambers"><span></span><span></span></div><h3>Dual-chamber<br>concept</h3><p>A two-part body concept designed to keep different cleaning materials separate and make the routine more adaptable.</p><span class="card-foot">A MORE FLEXIBLE APPROACH ↗</span></article>
-        <article class="feature-card feature-card-sage reveal"><div class="feature-number">02</div><div class="feature-icon icon-head"><div></div></div><h3>Replaceable<br>brush heads</h3><p>Explore a replaceable-head system that lets the main handle remain part of your everyday routine as heads are changed.</p><span class="card-foot">DESIGNED TO ADAPT ↗</span></article>
-        <article class="feature-card feature-card-amber reveal"><div class="feature-number">03</div><div class="feature-icon icon-spark">★</div><h3>Purposeful<br>simplicity</h3><p>A clean, considered form focused on useful features—without making the everyday task more complicated.</p><span class="card-foot">LESS, BUT BETTER THOUGHT OUT ↗</span></article>
+        <article class="feature-card feature-card-dark reveal"><div class="feature-number">01</div><div class="feature-icon icon-chambers"><span></span><span></span></div><h3>Dual-chamber<br>concept</h3><p>A two-part body designed to keep separate cleaning materials distinct, giving the concept a more adaptable approach to kitchen cleaning.</p><span class="card-foot">A MORE FLEXIBLE APPROACH ↗</span></article>
+        <article class="feature-card feature-card-sage reveal"><div class="feature-number">02</div><div class="feature-icon icon-head"><div></div></div><h3>Replaceable<br>brush heads</h3><p>The brush head can be replaced while keeping the main handle in use, supporting a more reusable design.</p><span class="card-foot">DESIGNED TO ADAPT ↗</span></article>
+        <article class="feature-card feature-card-amber reveal"><div class="feature-number">03</div><div class="feature-icon icon-spark">↻</div><h3>Customer-informed<br>design</h3><p>We’ve adjusted and refined our concept in response to customer opinions, feedback, and the needs people shared with us.</p><span class="card-foot">SHAPED BY REAL FEEDBACK ↗</span></article>
+        <article class="feature-card feature-card-dark reveal"><div class="feature-number">04</div><div class="feature-icon icon-spark">↑</div><h3>Button-powered<br>dispensing</h3><p>Our concept uses a button on the lid to create air pressure that helps push liquid through the dispenser, similar in principle to a soap-dispensing brush.</p><span class="card-foot">BUILT FOR CONVENIENCE ↗</span></article>
       </div>
-    </section>
-
-    <section class="values section-pad" id="values">
-      <div class="values-visual"><div class="values-circle"><span class="circle-text">A MORE CONSIDERED ROUTINE • A MORE CONSIDERED ROUTINE •</span><div class="values-center"><img src="logo.webp" alt="OneScrub logo"></div></div><div class="values-caption">GOOD DESIGN STARTS<br>WITH GOOD QUESTIONS.</div></div>
-      <div class="values-copy reveal"><div class="section-kicker">03 — OUR APPROACH</div><h2>Designed with<br><em>purpose in mind.</em></h2><p>We believe useful products begin by paying attention: to the task, to the materials, and to the small frustrations that shape everyday life.</p><ul><li><span>01</span> Practical, user-centered thinking</li><li><span>02</span> Adaptability over disposability</li><li><span>03</span> Simple forms, clear purpose</li></ul><a class="text-link" href="contact.html">Follow the concept <span>↗</span></a></div>
     </section>
 
     <section class="faqs section-pad" id="faqs">
@@ -70,15 +82,15 @@
         <details class="faq-item"><summary>Can I share feedback or suggestions?</summary><p>Absolutely. We welcome questions, ideas, suggestions, and feedback through our Contact page.</p></details>
         <details class="faq-item"><summary>How can I follow or contact OneScrub?</summary><p>Follow @theonescrubofficial on Instagram or email teamonescrub@gmail.com. You can also use our Contact page.</p></details>
       </div>
-      <div class="faq-cta"><h3>Still have questions?</h3><p>We’d be happy to hear from you.</p><a class="button button-dark" href="contact.html">Contact our team <span>↗</span></a></div>
+      <div class="faq-cta"><h3>Still have questions?</h3><p>We’d be happy to hear from you.</p><a class="button button-dark" href="/contact">Contact our team <span>↗</span></a></div>
     </section>
   </main>
   <footer class="site-footer">
-  <a class="brand footer-brand" href="index.html#home" aria-label="OneScrub home"><img class="brand-logo" src="logo.webp" alt=""><span class="brand-name">OneScrub</span></a>
+  <a class="brand footer-brand" href="/#home" aria-label="OneScrub home"><img class="brand-logo" src="logo.webp" alt=""><span class="brand-name">OneScrub</span></a>
   <div class="footer-columns">
-    <div class="footer-column"><h2>Explore</h2><a href="index.html#home">Home</a><a href="about.html">About Us</a><a href="index.html#faqs">FAQs</a></div>
-    <div class="footer-column"><h2>Connect</h2><a href="contact.html">Contact Us</a><a href="https://www.instagram.com/theonescrubofficial/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="mailto:teamonescrub@gmail.com">Email</a></div>
-    <div class="footer-column"><h2>Information</h2><a href="privacy.html">Privacy Policy</a></div>
+    <div class="footer-column"><h2>Explore</h2><a href="/#home">Home</a><a href="/about">About Us</a><a href="/#faqs">FAQs</a></div>
+    <div class="footer-column"><h2>Connect</h2><a href="/contact">Contact Us</a><a href="https://www.instagram.com/theonescrubofficial/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="mailto:teamonescrub@gmail.com">Email</a></div>
+    <div class="footer-column"><h2>Information</h2><a href="/privacy">Privacy Policy</a></div>
   </div>
   <div class="footer-bottom"><span>© <span id="year"></span> OneScrub. Concept in development.</span><a href="#top" class="back-top">BACK TO TOP ↑</a></div>
 </footer>
