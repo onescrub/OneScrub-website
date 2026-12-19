@@ -130,7 +130,7 @@ h1,h2,h3,.brand-mark,.values-center{font-family:var(--sans)}
 .footer-social-icons a{width:38px;height:38px;display:grid;place-items:center;transition:transform .2s}
 .footer-social-icons a:hover{transform:translateY(-2px)}
 .footer-social-icons img{display:block;width:36px;height:36px;object-fit:contain}
-.footer-social-icons .footer-email-icon{filter:grayscale(100%)}
+.footer-social-icons .footer-email-icon{filter:brightness(0%)}
 @media(max-width:850px){
   .development-preview,.tester-content,.reserve-content{grid-template-columns:1fr;gap:30px}
   .tester-hero{padding:60px 5% 40px}
