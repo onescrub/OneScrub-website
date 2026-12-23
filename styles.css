@@ -152,7 +152,8 @@ h1,h2,h3,.brand-mark,.values-center{font-family:var(--sans)}
 .article-hero h1 em,.article-content h2 em{font-style:normal;color:var(--forest)}
 .article-hero>p:last-child{max-width:700px;color:#65716b;line-height:1.9;font-size:16px;margin:0}
 .article-cover{padding:0 7.2% 54px;background:var(--cream)}
-.article-cover img{display:block;width:100%;max-height:520px;object-fit:cover;border-radius:3px}
+/* Keep article cover images consistent without cropping off product details. */
+.article-cover img{display:block;width:100%;height:clamp(260px,38vw,460px);object-fit:contain;object-position:center;background:#eeece3;border-radius:3px}
 .article-content{max-width:1080px;margin:0 auto;padding:20px 7.2% 80px}
 .article-section{padding:35px 0;border-bottom:1px solid #234e4320}
 .article-section:last-child{border-bottom:0}
@@ -196,7 +197,8 @@ h1,h2,h3,.brand-mark,.values-center{font-family:var(--sans)}
 .development-card{background:#fffdf8;border:1px solid #e7e3d9;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
 .development-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px #26332f12}
 .development-card-image{display:block;height:230px;background:#e9e6dc;overflow:hidden}
-.development-card-image img{width:100%;height:100%;object-fit:cover;display:block}
+/* Use a consistent landscape frame for development cards, including portrait product photos. */
+.development-card-image img{width:100%;height:100%;object-fit:contain;object-position:center;background:#eeece3;display:block}
 .development-card-body{padding:23px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
 .development-card-meta{display:flex;align-items:center;gap:11px;color:var(--forest);font-size:10px;font-weight:800;letter-spacing:.14em}
 .development-card-meta span:first-child{width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:var(--cream)}
@@ -223,7 +225,7 @@ h1,h2,h3,.brand-mark,.values-center{font-family:var(--sans)}
 .development-link-inner p{grid-column:1;grid-row:3;max-width:540px;color:#65716b;margin:13px 0 0;line-height:1.8}
 .development-link-inner .button{grid-column:2;grid-row:2/4;white-space:nowrap}
 .article-testing-image{margin:24px 0 28px}
-.article-testing-image img{display:block;width:100%;max-height:440px;object-fit:cover;border-radius:12px}
+ .article-testing-image img{display:block;width:100%;height:clamp(240px,34vw,420px);object-fit:contain;object-position:center;background:#eeece3;border-radius:12px}
 .article-testing-image figcaption{font-size:10px;font-weight:800;letter-spacing:.12em;color:#65716b;margin-top:10px}
 @media(max-width:850px){.development-card-grid{grid-template-columns:1fr 1fr}.development-card-image{height:210px}.development-section-heading{display:block}.development-section-heading p{margin-top:16px}.development-link-inner{grid-template-columns:1fr;padding:28px}.development-link-inner h2,.development-link-inner p,.development-link-inner .button{grid-column:1;grid-row:auto}.development-link-inner .button{margin-top:22px;justify-self:start}}
 @media(max-width:600px){.development-hero{padding:65px 7%}.development-articles-section{padding-top:55px;padding-bottom:55px}.development-card-grid,.development-next-steps{grid-template-columns:1fr}.development-card-image{height:230px}.development-next-card{padding:27px;min-height:300px}.development-next-steps{padding-bottom:58px}.development-link-inner{padding:25px 22px}}
